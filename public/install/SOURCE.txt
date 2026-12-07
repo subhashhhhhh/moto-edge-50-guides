@@ -1,0 +1,4 @@
+CalyxOS web installer for Motorola Edge 50 (tank), unofficial.
+Built from https://gitlab.com/CalyxOS/calyxos-webinstall (MIT, based on kdrag0n/android-webinstall).
+Changes: edge50-changes.patch (branding, unofficial notices, tank-only release index).
+Build: BASE_URL=/install/ pnpm run build

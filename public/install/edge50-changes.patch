@@ -1,0 +1,371 @@
+diff --git a/.env b/.env
+index 158395d..28f4e7b 100644
+--- a/.env
++++ b/.env
+@@ -1,2 +1,2 @@
+-VITE_APP_OS_NAME=CalyxOS
++VITE_APP_OS_NAME="CalyxOS for Moto Edge 50 (unofficial)"
+ VITE_APP_OS_DESC="Privacy and security for everyone"
+\ No newline at end of file
+diff --git a/src/assets/releases.json b/src/assets/releases.json
+index a4819e7..a603cb1 100644
+--- a/src/assets/releases.json
++++ b/src/assets/releases.json
+@@ -1,302 +1,12 @@
+ {
+-  "FP6": {
+-    "name": "The Fairphone (Gen. 6)",
+-    "codename": "FP6",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
++  "tank": {
++    "name": "Motorola Edge 50",
++    "codename": "tank",
++    "date": "2026-12-07",
++    "version": "b08",
+     "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/FP6/17/FP6-factory-260800550.zip",
+-    "sha256": "2c638de0458403750bad1ea6a3c36c411d616edebf42d7ec3857c9b084061327",
+-    "web_install": false
+-  },
+-  "FP5": {
+-    "name": "Fairphone 5",
+-    "codename": "FP5",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/FP5/17/FP5-factory-260800550.zip",
+-    "sha256": "5f7e688bf843bf40b436ea52cf3d26b7f69d90e0829cd6215eff2051dc2573dc",
+-    "web_install": false
+-  },
+-  "FP4": {
+-    "name": "Fairphone 4",
+-    "codename": "FP4",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/FP4/17/FP4-factory-260800550.zip",
+-    "sha256": "e3b6dee66f050b6a41d7cefaa11d38d794ce948a311408562ed37a8738dcb482",
+-    "web_install": false
+-  },
+-  "fogo": {
+-    "name": "moto g 5G - 2024",
+-    "codename": "fogo",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/fogo/17/fogo-factory-260800550.zip",
+-    "sha256": "3a84ee13018ebc8d9562fb86fe7286b405228b4388f7e0eb3be0a636a8553d42",
+-    "web_install": true
+-  },
+-  "bangkk": {
+-    "name": "moto g84 5G",
+-    "codename": "bangkk",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/bangkk/17/bangkk-factory-260800550.zip",
+-    "sha256": "52f32627176f7c000e8c60bc74c2244476dc92533d894b180cf7c58336761e7e",
+-    "web_install": true
+-  },
+-  "fogos": {
+-    "name": "moto g34 5G and g45 5G",
+-    "codename": "fogos",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/fogos/17/fogos-factory-260800550.zip",
+-    "sha256": "0473c3ecddc46121d09d6ad0c1497bdcc14cf7ec069ddb8565566c6f2e449c1f",
+-    "web_install": true
+-  },
+-  "rhode": {
+-    "name": "moto g52",
+-    "codename": "rhode",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/rhode/17/rhode-factory-260800550.zip",
+-    "sha256": "4392c96d9170de50ebcca2008d7aa13f12767fe7cf7c7ef239ddd12bf925eb7c",
+-    "web_install": true
+-  },
+-  "hawao": {
+-    "name": "moto g42",
+-    "codename": "hawao",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/hawao/17/hawao-factory-260800550.zip",
+-    "sha256": "1fe7fe13c3c3270c71a5334e6addf9f97b531c76b2bbbd2318a68d5d42370d94",
+-    "web_install": true
+-  },
+-  "devon": {
+-    "name": "moto g32",
+-    "codename": "devon",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/devon/17/devon-factory-260800550.zip",
+-    "sha256": "0268ad969d0d695809c606b3a5a0c5f9b1b84529934cf2e860ef747f5d440953",
+-    "web_install": true
+-  },
+-  "stallion": {
+-    "name": "Pixel 10a",
+-    "codename": "stallion",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/stallion/17/stallion-factory-260800550.zip",
+-    "sha256": "af3324b46e8339832bec840166df040138eea1a4e68ee64c3fbd24cfd19fe044",
+-    "web_install": true
+-  },
+-  "tegu": {
+-    "name": "Pixel 9a",
+-    "codename": "tegu",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/tegu/17/tegu-factory-260800550.zip",
+-    "sha256": "b81cc943f8d45ce55a8da01841a234bbeba88dad26cade473e07c3f28fb87065",
+-    "web_install": true
+-  },
+-  "comet": {
+-    "name": "Pixel 9 Pro Fold",
+-    "codename": "comet",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/comet/17/comet-factory-260800550.zip",
+-    "sha256": "d9bc33c20960050a5a1ddd47ea5a7954b187e764641877b1fccea1aadb218570",
+-    "web_install": true
+-  },
+-  "komodo": {
+-    "name": "Pixel 9 Pro XL",
+-    "codename": "komodo",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/komodo/17/komodo-factory-260800550.zip",
+-    "sha256": "1e23be271948c8448ce12c8884497e77acacaf08fb9fdcd08540c1a3d7310f36",
+-    "web_install": true
+-  },
+-  "caiman": {
+-    "name": "Pixel 9 Pro",
+-    "codename": "caiman",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/caiman/17/caiman-factory-260800550.zip",
+-    "sha256": "c5cfc1b2db870bd2a2782e1c581ecb19f9a0e0ac3616b14e3e79b72541e08feb",
+-    "web_install": true
+-  },
+-  "tokay": {
+-    "name": "Pixel 9",
+-    "codename": "tokay",
+-    "date": "2026-11-27",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/tokay/17/tokay-factory-260800550.zip",
+-    "sha256": "595c417e6e0df11baaa7eb3351cdb9b0f6d3cc6ec444c69609ccc29f24c58d13",
+-    "web_install": true
+-  },
+-  "akita": {
+-    "name": "Pixel 8a",
+-    "codename": "akita",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/akita/17/akita-factory-260800550.zip",
+-    "sha256": "9cbad989c798bfaabb8e65a742e6906bb5315a7b21b2551dc5acb3429b17c519",
+-    "web_install": true
+-  },
+-  "husky": {
+-    "name": "Pixel 8 Pro",
+-    "codename": "husky",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/husky/17/husky-factory-260800550.zip",
+-    "sha256": "b97186e7accf71aa30ba879c3cb76ae9f2dae25a277153e1dc6705febdb55e07",
+-    "web_install": true
+-  },
+-  "shiba": {
+-    "name": "Pixel 8",
+-    "codename": "shiba",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/shiba/17/shiba-factory-260800550.zip",
+-    "sha256": "6051f6be2b10d68519ecd5943f70e8299f999ab11302f537b2da4a5ac49787d7",
+-    "web_install": true
+-  },
+-  "felix": {
+-    "name": "Pixel Fold",
+-    "codename": "felix",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/felix/17/felix-factory-260800550.zip",
+-    "sha256": "11a173454a4005db97e91e1d7c985a58d61e23feceb78cf8b6af1087ab32dde7",
+-    "web_install": true
+-  },
+-  "tangorpro": {
+-    "name": "Pixel Tablet",
+-    "codename": "tangorpro",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/tangorpro/17/tangorpro-factory-260800550.zip",
+-    "sha256": "cf6b0088b1628e6beed8a35d10ba5e9468d042ac3254e5801c81ceae8e396a28",
+-    "web_install": true
+-  },
+-  "lynx": {
+-    "name": "Pixel 7a",
+-    "codename": "lynx",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/lynx/17/lynx-factory-260800550.zip",
+-    "sha256": "a4d22ab50d606c7e9bd6afae1b6f489063e89c27e4f81a8a98c0a9169ddfbf7d",
+-    "web_install": true
+-  },
+-  "cheetah": {
+-    "name": "Pixel 7 Pro",
+-    "codename": "cheetah",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/cheetah/17/cheetah-factory-260800550.zip",
+-    "sha256": "0964cce5d0c996235b8698fde1447883a1aea02608b082780eb3e7723840a788",
+-    "web_install": true
+-  },
+-  "panther": {
+-    "name": "Pixel 7",
+-    "codename": "panther",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/panther/17/panther-factory-260800550.zip",
+-    "sha256": "15170d23a9e1e9aae9be7422de84a90fcdb9971829943e14f95ee0a11586bf87",
+-    "web_install": true
+-  },
+-  "bluejay": {
+-    "name": "Pixel 6a",
+-    "codename": "bluejay",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/bluejay/17/bluejay-factory-260800550.zip",
+-    "sha256": "d46ab33d9cec2cdbb75467e4e97661142e5d7c5ea8e83bba17d7398a8d38078f",
+-    "web_install": true
+-  },
+-  "raven": {
+-    "name": "Pixel 6 Pro",
+-    "codename": "raven",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/raven/17/raven-factory-260800550.zip",
+-    "sha256": "46d0233ff1f426228b81788eaa3310db8fdaaed90b9edc0319cfcd9e98c47edb",
+-    "web_install": true
+-  },
+-  "oriole": {
+-    "name": "Pixel 6",
+-    "codename": "oriole",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/oriole/17/oriole-factory-260800550.zip",
+-    "sha256": "615c7359fe6f3fbd0db6270e81726ecee453bf4a7eea03ed0d53b5735aba4eb0",
+-    "web_install": true
+-  },
+-  "otter": {
+-    "name": "SHIFTphone 8",
+-    "codename": "otter",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/otter/17/otter-factory-260800550.zip",
+-    "sha256": "1fb686ed31d4fc8ebdd5e3dcc53036e75044049d8fdaadaa6ef66cfdb761bc01",
+-    "web_install": false
+-  },
+-  "barbet": {
+-    "name": "Pixel 5a (5G)",
+-    "codename": "barbet",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/barbet/17/barbet-factory-260800550.zip",
+-    "sha256": "a2d43654cc8c092d9ff8b639415ccf3c130994cf02db3ce2f26576647455679c",
+-    "web_install": true
+-  },
+-  "bramble": {
+-    "name": "Pixel 4a (5G)",
+-    "codename": "bramble",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/bramble/17/bramble-factory-260800550.zip",
+-    "sha256": "47bc17906fdf99d4c64dd55dba60ff0715a73e08defd455412f710da31837858",
+-    "web_install": true
+-  },
+-  "redfin": {
+-    "name": "Pixel 5",
+-    "codename": "redfin",
+-    "date": "2026-11-28",
+-    "version": "8.0.5.50",
+-    "variant": "factory",
+-    "url": "https://release.calyxos.org/factory/redfin/17/redfin-factory-260800550.zip",
+-    "sha256": "00e834282d618802fa613c4ca486e35f977b8416223c5b3e283918369ea19cf9",
++    "url": "https://pub-ad401925ac27404880bb8dd5f529709e.r2.dev/calyxos/tank/tank-factory-b08.zip",
++    "sha256": "1858a5e9d1b8530fddc7bb33ad1bd1e15a98d0e85fa0ab43eb84dc50bc7ec259",
+     "web_install": true
+   }
+-}
++}
+\ No newline at end of file
+diff --git a/src/components/AboutCalyxOS.vue b/src/components/AboutCalyxOS.vue
+index 8846eb4..53c6e8f 100644
+--- a/src/components/AboutCalyxOS.vue
++++ b/src/components/AboutCalyxOS.vue
+@@ -13,8 +13,9 @@
+     </p>
+ 
+     <p class="mt-2">
+-      <b>Automatic system updates:</b> CalyxOS ensures monthly (at least), over-the-air security
+-      and feature updates to keep your phone secure and compatible with popular apps.
++      <b>Unofficial build:</b> this is a community CalyxOS build for the Moto Edge 50 (tank), not
++      made or supported by the CalyxOS project. Updates are published on
++      <a href="https://edge50.pages.dev/roms/calyxos/">edge50.pages.dev</a>.
+     </p>
+ 
+     <p class="mt-2">
+diff --git a/src/components/ConnectStep.vue b/src/components/ConnectStep.vue
+index 0f0d9ee..d53c5fe 100644
+--- a/src/components/ConnectStep.vue
++++ b/src/components/ConnectStep.vue
+@@ -55,9 +55,8 @@
+         </div>
+         <div v-else>
+           <p>
+-            We're sorry, your device is not supported by CalyxOS.<br />
+-            Please Visit <a href="https://calyxos.org/install/">calyxos.org/install</a> for a list
+-            of supported devices.
++            This installer only supports the Motorola Edge 50 (tank).<br />
++            For official CalyxOS devices, visit <a href="https://calyxos.org/install/">calyxos.org/install</a>.
+           </p>
+         </div>
+       </v-alert>
+diff --git a/src/components/PrepareStep.vue b/src/components/PrepareStep.vue
+index 928d4ff..3e7d6ef 100644
+--- a/src/components/PrepareStep.vue
++++ b/src/components/PrepareStep.vue
+@@ -5,7 +5,8 @@
+ 
+       <div class="text-body-1">
+         <p>
+-          Here are simple steps to install CalyxOS on your device. In the following steps, most
++          This installs an <strong>unofficial</strong> CalyxOS build on the Motorola Edge 50 (tank).
++          It is not made or supported by the CalyxOS project. Here are simple steps to install it. In the following steps, most
+           actions are done through clicking buttons on this page. Please follow the instruction
+           carefully to ensure successful installation.
+         </p>

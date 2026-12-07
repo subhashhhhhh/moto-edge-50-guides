@@ -1,0 +1,72 @@
+---
+title: CalyxOS (unofficial)
+description: Unofficial CalyxOS (Android 17) build for Motorola Edge 50 (tank), with a relockable bootloader and a web installer.
+---
+
+:::caution
+Unofficial build. It is not made or supported by the CalyxOS project. Installing it wipes your phone. Back up first.
+:::
+
+## Overview
+
+- Device: Motorola Edge 50 (tank, XT2407)
+- Base: CalyxOS android17 (CP2A.260605.016), November 2026 security patch
+- Build: b08, signed with its own release keys
+- Bootloader: **can be relocked** after install (custom AVB key). Motorola reports the locked state as verified.
+- Google: no Google Play services. microG is included.
+- Source: [device trees](https://github.com/subhashhhhhh/device_motorola_tank) (branch `android17`), based on viquituKings' LineageOS 24.0 trees
+
+## What works
+
+| Feature | Status |
+|---------|--------|
+| 50MP Moto Camera (full 8192×6144) | Works |
+| Wi-Fi 6 and Wi-Fi 6 hotspot (5 GHz, 80 MHz) | Works |
+| Fingerprint, calls, mobile data (APNs built in) | Works |
+| Relocked bootloader | Works |
+| Paytm UPI (relocked, Google account added in microG, Google WebView installed) | Works |
+| PhonePe, BHIM, Google Pay | Do not work (they need stronger Play Integrity than microG gives) |
+| Dolby Atmos | Not yet, planned for a later update |
+
+## Install with the web installer (beta)
+
+You need Chrome or Edge on a computer, a USB cable, and an unlocked bootloader. See [Unlock Bootloader](/unlock/) first.
+
+<a href="/install/" target="_blank" rel="noopener"><strong>Open the CalyxOS web installer →</strong></a>
+
+The installer:
+
+1. Downloads the factory image (2.6 GB).
+2. Flashes it over USB from the browser.
+3. Installs the build's AVB key.
+4. Offers to relock the bootloader.
+
+:::note
+The web installer is new and has not been run on many phones yet. If a step fails, stop and ask in the [Telegram group](https://t.me/moto_edge_50) before you try anything else.
+:::
+
+## Install manually
+
+Download the factory image and check its SHA-256:
+
+- [tank-factory-b08.zip](https://pub-ad401925ac27404880bb8dd5f529709e.r2.dev/calyxos/tank/tank-factory-b08.zip) (2.6 GB)
+- SHA-256: `1858a5e9d1b8530fddc7bb33ad1bd1e15a98d0e85fa0ab43eb84dc50bc7ec259`
+
+Then, with the phone in the bootloader:
+
+```sh
+unzip tank-factory-b08.zip && cd tank-b08
+fastboot erase avb_custom_key
+fastboot flash avb_custom_key avb_custom_key.img
+fastboot -w update image-tank-b08.zip
+```
+
+After the first boot, finish setup. Then reboot to the bootloader and run `fastboot oem lock` if you want to relock. Relocking wipes the phone again.
+
+:::danger
+Before you relock, turn on **Developer options → OEM unlocking** in CalyxOS. Keep your Motorola unlock code. Without both, you cannot unlock again if something goes wrong.
+:::
+
+## Updates
+
+Updates are full OTA packages signed with the same keys. They install without unlocking or wiping.

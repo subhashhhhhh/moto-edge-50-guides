@@ -7,7 +7,8 @@ Only flash builds explicitly marked for **tank** (XT2407). Builds for Fusion / P
 
 | ROM | Android | Variant | Status | Updated |
 |-----|---------|---------|--------|---------|
-| [Evolution X 12.2](/roms/evolution-x/) | 17 | Unofficial, GApps | Active — only ROM for tank right now | 2026-09-11 |
+| [Evolution X 12.2](/roms/evolution-x/) | 17 | Unofficial, GApps | Active | 2026-09-11 |
+| [CalyxOS](/roms/calyxos/) | 17 | Unofficial, microG, relockable, [web installer](/install/) | Beta | 2026-12-07 |
 
 ## How to add a ROM
 

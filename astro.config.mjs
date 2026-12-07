@@ -34,6 +34,8 @@ export default defineConfig({
 					items: [
 						{ label: 'All ROMs', slug: 'roms' },
 						{ label: 'Evolution X 12.2', slug: 'roms/evolution-x' },
+						{ label: 'CalyxOS (unofficial)', slug: 'roms/calyxos' },
+						{ label: 'CalyxOS web installer', link: '/install/', attrs: { target: '_blank' } },
 					],
 				},
 				{
